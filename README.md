@@ -30,3 +30,5 @@ git commit -am "Index: poc/<name>" && git push
 
 | Branch | Concept | Status | Notes |
 | ------ | ------- | ------ | ----- |
+| [`poc/hello-world`](https://github.com/spenjan/ios-poc/tree/poc/hello-world) | Minimal SwiftUI app proving build, signing, and device install | Done | Personal team LGQ7A69GG9 |
+| [`poc/ai-gatekeeper`](https://github.com/spenjan/ios-poc/tree/poc/ai-gatekeeper) | Block chosen apps; unlock by giving a spoken reason judged by an on-device AI (Screen Time APIs, Speech, Foundation Models) | In progress | iOS 26, no network. TestFlight needs Apple's Family Controls distribution approval |
