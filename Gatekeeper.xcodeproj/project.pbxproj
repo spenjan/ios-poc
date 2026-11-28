@@ -11,17 +11,22 @@
 		2A22DD58602C5F5878B8F174 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51D520E529737EA7705B3736 /* AppModel.swift */; };
 		51383A262627BEB920CFACB2 /* ShieldActionExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 482DFE63F2118C3DFC3350A1 /* ShieldActionExtension.swift */; };
 		677C0BE3B16F8C0331F17556 /* GatekeeperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 668F1E95899BFB9FE2BB5ADB /* GatekeeperApp.swift */; };
+		6914EA95585253B623E77782 /* PleadNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FBF4A7433363A795A300161 /* PleadNotifications.swift */; };
 		79C5118D623C423C3121F953 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */; };
 		9D58AD98180B3AB15ADFC561 /* Judge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F487EA6D2EBA1AD711C3E5 /* Judge.swift */; };
 		A66C8C86CDBD4443636A6302 /* GatekeeperShieldAction.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 317ED991B8F3511498E8B640 /* GatekeeperShieldAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A6CCB5E0C017B734CA9C1FDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1EB5E9079F92D757277F3E04 /* Assets.xcassets */; };
+		AC49D2CF47765BCC9F2562E4 /* PleadNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FBF4A7433363A795A300161 /* PleadNotifications.swift */; };
 		C209F4BA80FB52626F354209 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */; };
 		D258DF73D91C1F8F7C627B0C /* GatekeeperMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EC0A3EE691E6855FE8C2C75F /* GatekeeperMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		D3364DFB1EA217BF1138B9B8 /* ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 318B336B0E5B77271980F13C /* ShieldConfigurationExtension.swift */; };
 		E04777854B02F434ED5F4DD8 /* GatekeeperShieldConfig.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6597EB6C3A3D16E1E3C702D6 /* GatekeeperShieldConfig.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E23D68EBB06B21E5A4B80F23 /* PleadNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FBF4A7433363A795A300161 /* PleadNotifications.swift */; };
 		EC32B08BAADE8567B058117F /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */; };
 		F3D6C225B6FFADD424C2833F /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */; };
 		F55B7DC19FC2D63FFC2AFE52 /* VoiceRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5250F6E2BE5F61A059A723D /* VoiceRecorder.swift */; };
+		F5D1281E5998605A5B6420B0 /* BackgroundJudge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E98A1D3E997627CA27F63D /* BackgroundJudge.swift */; };
+		F97FEE48743F3423EA704AEB /* PleadNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FBF4A7433363A795A300161 /* PleadNotifications.swift */; };
 		FAABCFC75DA7D7C92504B44E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ED34330A874337EDC2219DC /* ContentView.swift */; };
 		FC59C52DDC725D24DEA54DCF /* ActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 107DC4B8113938FD28C8642E /* ActivityMonitorExtension.swift */; };
 /* End PBXBuildFile section */
@@ -82,6 +87,8 @@
 		77F487EA6D2EBA1AD711C3E5 /* Judge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Judge.swift; sourceTree = "<group>"; };
 		948D084B1174A65BF31FAA5D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		9DED1A8E281275E25A7CF7F9 /* ActivityMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ActivityMonitor.entitlements; sourceTree = "<group>"; };
+		9FBF4A7433363A795A300161 /* PleadNotifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PleadNotifications.swift; sourceTree = "<group>"; };
+		A5E98A1D3E997627CA27F63D /* BackgroundJudge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundJudge.swift; sourceTree = "<group>"; };
 		C295A1E91792B1530B69CEE9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E1062D05F4706D1337E1F4BE /* ShieldConfig.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShieldConfig.entitlements; sourceTree = "<group>"; };
 		E5250F6E2BE5F61A059A723D /* VoiceRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceRecorder.swift; sourceTree = "<group>"; };
@@ -126,6 +133,7 @@
 		63E93874DDF1AFE001DB2501 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
+				9FBF4A7433363A795A300161 /* PleadNotifications.swift */,
 				704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */,
 			);
 			path = Shared;
@@ -148,6 +156,7 @@
 			children = (
 				51D520E529737EA7705B3736 /* AppModel.swift */,
 				1EB5E9079F92D757277F3E04 /* Assets.xcassets */,
+				A5E98A1D3E997627CA27F63D /* BackgroundJudge.swift */,
 				0ED34330A874337EDC2219DC /* ContentView.swift */,
 				289EBE9EC6E56B7A14525B8E /* Gatekeeper.entitlements */,
 				668F1E95899BFB9FE2BB5ADB /* GatekeeperApp.swift */,
@@ -310,9 +319,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				2A22DD58602C5F5878B8F174 /* AppModel.swift in Sources */,
+				F5D1281E5998605A5B6420B0 /* BackgroundJudge.swift in Sources */,
 				FAABCFC75DA7D7C92504B44E /* ContentView.swift in Sources */,
 				677C0BE3B16F8C0331F17556 /* GatekeeperApp.swift in Sources */,
 				9D58AD98180B3AB15ADFC561 /* Judge.swift in Sources */,
+				F97FEE48743F3423EA704AEB /* PleadNotifications.swift in Sources */,
 				127F53E22B77E4BB381BDEC1 /* PleadView.swift in Sources */,
 				C209F4BA80FB52626F354209 /* SharedState.swift in Sources */,
 				F55B7DC19FC2D63FFC2AFE52 /* VoiceRecorder.swift in Sources */,
@@ -324,6 +335,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				FC59C52DDC725D24DEA54DCF /* ActivityMonitorExtension.swift in Sources */,
+				6914EA95585253B623E77782 /* PleadNotifications.swift in Sources */,
 				79C5118D623C423C3121F953 /* SharedState.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -332,6 +344,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AC49D2CF47765BCC9F2562E4 /* PleadNotifications.swift in Sources */,
 				EC32B08BAADE8567B058117F /* SharedState.swift in Sources */,
 				D3364DFB1EA217BF1138B9B8 /* ShieldConfigurationExtension.swift in Sources */,
 			);
@@ -341,6 +354,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E23D68EBB06B21E5A4B80F23 /* PleadNotifications.swift in Sources */,
 				F3D6C225B6FFADD424C2833F /* SharedState.swift in Sources */,
 				51383A262627BEB920CFACB2 /* ShieldActionExtension.swift in Sources */,
 			);

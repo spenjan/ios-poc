@@ -20,7 +20,7 @@ final class AppModel {
     func requestAuthorization() async {
         do {
             try await AuthorizationCenter.shared.requestAuthorization(for: .individual)
-            _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .timeSensitive])
+            _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound])
             setupError = nil
         } catch {
             setupError = "Screen Time access was not granted: \(error.localizedDescription)"

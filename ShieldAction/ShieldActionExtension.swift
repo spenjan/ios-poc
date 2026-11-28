@@ -16,9 +16,8 @@ final class ShieldActionExtension: ShieldActionDelegate {
                 // .defer keeps the shield up and redraws it.
                 completionHandler(.defer)
             }
-        case .secondaryButtonPressed:
-            completionHandler(.close)
-        @unknown default:
+        default:
+            // Secondary button and submenu items: just dismiss.
             completionHandler(.close)
         }
     }
