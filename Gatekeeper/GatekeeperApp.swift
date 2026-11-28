@@ -22,13 +22,22 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         UNUserNotificationCenter.current().delegate = self
+        PleadNotifications.registerCategory()
         return true
     }
 
-    // Tapping the shield's notification opens the app; the pending request is
-    // already in the App Group, so refreshing brings up the voice screen.
+    // A reply typed or dictated into the plead notification arrives here with the
+    // app in the background: judge it without opening Gatekeeper.
+    // Tapping the notification itself opens the app; the pending request is already
+    // in the App Group, so refreshing brings up the voice screen.
     func userNotificationCenter(_ center: UNUserNotificationCenter,
                                 didReceive response: UNNotificationResponse) async {
+        if response.actionIdentifier == PleadNotifications.replyAction,
+           let reply = response as? UNTextInputNotificationResponse {
+            let tokenString = response.notification.request.content.userInfo[PleadNotifications.tokenKey] as? String
+            await BackgroundJudge.handle(reply: reply.userText, tokenString: tokenString)
+            return
+        }
         await MainActor.run { AppModel.shared.refresh() }
     }
 

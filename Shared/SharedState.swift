@@ -23,6 +23,17 @@ struct UnlockGrant: Codable, Identifiable, Hashable {
 struct AccessRequest: Codable, Equatable {
     var token: ApplicationToken
     var createdAt: Date
+    /// A reason typed or dictated into the notification that couldn't be judged in
+    /// the background; the voice screen starts from it.
+    var transcript: String? = nil
+}
+
+/// The most recent AI verdict for an app, shown on its shield.
+struct VerdictRecord: Codable {
+    var token: ApplicationToken
+    var allowed: Bool
+    var reason: String
+    var at: Date
 }
 
 enum SharedState {
@@ -32,6 +43,24 @@ enum SharedState {
         static let grants = "grants"
         static let pending = "pendingRequest"
         static let names = "appNames"
+        static let verdict = "lastVerdict"
+        static let prompted = "lastPromptedAt"
+    }
+
+    static var lastVerdict: VerdictRecord? {
+        get { read(Key.verdict) }
+        set { write(newValue, Key.verdict) }
+    }
+
+    /// Debounce for the shield's automatic notification: iOS can ask for the
+    /// shield configuration several times per display.
+    static func shouldPrompt(for token: ApplicationToken, now: Date = .now, every seconds: TimeInterval = 20) -> Bool {
+        guard let key = tokenString(token) else { return false }
+        var stamps = (Gate.defaults.dictionary(forKey: Key.prompted) as? [String: Double]) ?? [:]
+        if let last = stamps[key], now.timeIntervalSince1970 - last < seconds { return false }
+        stamps[key] = now.timeIntervalSince1970
+        Gate.defaults.set(stamps, forKey: Key.prompted)
+        return true
     }
 
     static var selection: FamilyActivitySelection {
@@ -72,8 +101,15 @@ enum SharedState {
         Gate.defaults.set(names, forKey: Key.names)
     }
 
-    private static func key(for token: ApplicationToken) -> String? {
+    private static func key(for token: ApplicationToken) -> String? { tokenString(token) }
+
+    static func tokenString(_ token: ApplicationToken) -> String? {
         (try? JSONEncoder().encode(token))?.base64EncodedString()
+    }
+
+    static func token(from string: String) -> ApplicationToken? {
+        guard let data = Data(base64Encoded: string) else { return nil }
+        return try? JSONDecoder().decode(ApplicationToken.self, from: data)
     }
 
     private static func read<T: Decodable>(_ key: String) -> T? {

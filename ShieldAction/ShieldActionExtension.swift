@@ -3,19 +3,17 @@ import ManagedSettings
 import UserNotifications
 
 /// Handles the shield's buttons. A shield action cannot open an app or show UI, so
-/// "Ask for access" saves the request to the App Group and posts a local
-/// notification; tapping it opens Gatekeeper straight into the voice screen.
+/// "Ask again" re-posts the reply-able plead notification (the shield configuration
+/// already posts one when the shield first appears).
 final class ShieldActionExtension: ShieldActionDelegate {
     override func handle(action: ShieldAction, for application: ApplicationToken,
                          completionHandler: @escaping (ShieldActionResponse) -> Void) {
         switch action {
         case .primaryButtonPressed:
             SharedState.pendingRequest = AccessRequest(token: application, createdAt: .now)
-            let name = SharedState.appName(for: application) ?? "this app"
-            notify(title: "Make your case",
-                   body: "Tap to tell Gatekeeper why you need \(name) right now.",
-                   plead: true) {
-                // .defer keeps the shield up and redraws it ("Tap the notification").
+            PleadNotifications.registerCategory()
+            PleadNotifications.postPrompt(for: application, appName: SharedState.appName(for: application)) {
+                // .defer keeps the shield up and redraws it.
                 completionHandler(.defer)
             }
         case .secondaryButtonPressed:

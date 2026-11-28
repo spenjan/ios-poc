@@ -46,7 +46,10 @@ struct PleadView: View {
                 }
             }
         }
-        .task { _ = await recorder.requestPermissions() }
+        .task {
+            if let text = request.transcript, recorder.transcript.isEmpty { recorder.transcript = text }
+            _ = await recorder.requestPermissions()
+        }
     }
 
     // MARK: Listening

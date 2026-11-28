@@ -12,10 +12,13 @@ Everything runs on the iPhone: no network calls anywhere.
 ## Flow
 
 1. **Setup** (Gatekeeper app): grant Screen Time access (`FamilyControls`, `.individual`) and notifications, then choose apps with the system `FamilyActivityPicker`. Gatekeeper shields them with `ManagedSettingsStore`.
-2. **Open a blocked app**: iOS shows the Gatekeeper shield ("Instagram is gated", button **Ask for access**).
-3. **Ask for access**: iOS shields can't host custom UI or launch apps, so the shield action extension saves the request to the App Group and posts a local notification. The shield redraws as "Tap the notification".
-4. **Tap the notification**: Gatekeeper opens straight to the voice screen for that app. Tap the mic, make your case, tap **Submit my case**.
-5. **Verdict**: a green "Access granted, unlocked for N minutes" card with the AI's reason, or a red "Access denied" card with the reason and a **Try again** button.
+2. **Open a blocked app**: iOS shows the Gatekeeper shield, and the shield configuration extension immediately posts a notification: "Why do you need Instagram?" (debounced, since iOS can ask for the shield several times).
+3. **Plead from the banner, without leaving the shield**: pull the notification down, tap the keyboard mic, say your reason, tap **Send**. This is a text-reply notification action, so iOS wakes Gatekeeper in the background with the text; no app switch. (Shields can't host custom UI, record audio or open apps, so the notification is the closest public-API surface to the shield itself.)
+4. **Verdict, as a notification**:
+   - Granted: the shield lifts and a banner says "Instagram unlocked for N min" with the AI's reason.
+   - Denied: a new reply-able banner shows the reason so you can try again on the spot. The next time the shield is drawn it shows "Denied" and the reason.
+   - Couldn't judge in the background: a "Tap to finish in Gatekeeper" banner opens the full voice screen with your reason prefilled.
+5. **Fallbacks**: the shield's **Ask again** button re-posts the prompt. Tapping the notification body (instead of replying) opens the full voice screen in Gatekeeper, as in the first version.
 6. **Relock**: the unlock schedules a one-off DeviceActivity interval; when it ends, the monitor extension puts the shield back, even if Gatekeeper isn't running.
 
 You can also test the voice flow without the shield: tap **Plead** next to an app in Gatekeeper.
@@ -43,6 +46,9 @@ All share `Shared/SharedState.swift` and the App Group `group.com.spencerjanis.p
 - Apps selected only through a category are shielded, but can't be unlocked individually. Select apps one by one.
 - Websites in the picker are ignored.
 - The app name in the AI prompt comes from the shield extension. Until you've hit the shield once for an app, the prompt says "an app the user chose to block".
+- The reply is dictated through the system keyboard (on-device for English on recent iPhones), not Gatekeeper's own recognizer, because extensions can't record audio.
+- The plead flow needs notifications allowed; a Focus mode can hide the banner.
+- iOS decides when to redraw a shield, so the "Denied" text may only appear the next time the shield is shown.
 - The model can be argued with. It's a POC, not a lock.
 
 ## Build and run
