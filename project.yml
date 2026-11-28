@@ -1,0 +1,117 @@
+name: Gatekeeper
+options:
+  bundleIdPrefix: com.spencerjanis.poc
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: LGQ7A69GG9
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+
+targets:
+  Gatekeeper:
+    type: application
+    platform: iOS
+    sources:
+      - Gatekeeper
+      - Shared
+    entitlements:
+      path: Gatekeeper/Gatekeeper.entitlements
+      properties:
+        com.apple.developer.family-controls: true
+        com.apple.security.application-groups:
+          - group.com.spencerjanis.poc.gatekeeper
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spencerjanis.poc.gatekeeper
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Gatekeeper
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: Gatekeeper listens while you explain why you need a blocked app.
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: Gatekeeper transcribes your reason on this iPhone. Audio never leaves the device.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    dependencies:
+      - target: GatekeeperShieldConfig
+      - target: GatekeeperShieldAction
+      - target: GatekeeperMonitor
+
+  # Draws the shield screen shown over a blocked app.
+  GatekeeperShieldConfig:
+    type: app-extension
+    platform: iOS
+    sources:
+      - ShieldConfig
+      - Shared
+    info:
+      path: ShieldConfig/Info.plist
+      properties:
+        CFBundleDisplayName: Gatekeeper Shield
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.ManagedSettingsUI.shield-configuration-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShieldConfigurationExtension
+    entitlements:
+      path: ShieldConfig/ShieldConfig.entitlements
+      properties:
+        com.apple.developer.family-controls: true
+        com.apple.security.application-groups:
+          - group.com.spencerjanis.poc.gatekeeper
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spencerjanis.poc.gatekeeper.shieldconfig
+
+  # Handles the shield's buttons: records the request and posts a notification
+  # that opens the Gatekeeper app (shields cannot host custom UI or open apps).
+  GatekeeperShieldAction:
+    type: app-extension
+    platform: iOS
+    sources:
+      - ShieldAction
+      - Shared
+    info:
+      path: ShieldAction/Info.plist
+      properties:
+        CFBundleDisplayName: Gatekeeper Shield Action
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.ManagedSettings.shield-action-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShieldActionExtension
+    entitlements:
+      path: ShieldAction/ShieldAction.entitlements
+      properties:
+        com.apple.developer.family-controls: true
+        com.apple.security.application-groups:
+          - group.com.spencerjanis.poc.gatekeeper
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spencerjanis.poc.gatekeeper.shieldaction
+
+  # Re-locks an app when its unlock window ends, even if Gatekeeper is not running.
+  GatekeeperMonitor:
+    type: app-extension
+    platform: iOS
+    sources:
+      - ActivityMonitor
+      - Shared
+    info:
+      path: ActivityMonitor/Info.plist
+      properties:
+        CFBundleDisplayName: Gatekeeper Monitor
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.deviceactivity.monitor-extension
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ActivityMonitorExtension
+    entitlements:
+      path: ActivityMonitor/ActivityMonitor.entitlements
+      properties:
+        com.apple.developer.family-controls: true
+        com.apple.security.application-groups:
+          - group.com.spencerjanis.poc.gatekeeper
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spencerjanis.poc.gatekeeper.monitor
