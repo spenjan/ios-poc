@@ -1,0 +1,694 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		127F53E22B77E4BB381BDEC1 /* PleadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F295A41F5F4CD2F27801D66 /* PleadView.swift */; };
+		2A22DD58602C5F5878B8F174 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51D520E529737EA7705B3736 /* AppModel.swift */; };
+		51383A262627BEB920CFACB2 /* ShieldActionExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 482DFE63F2118C3DFC3350A1 /* ShieldActionExtension.swift */; };
+		677C0BE3B16F8C0331F17556 /* GatekeeperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 668F1E95899BFB9FE2BB5ADB /* GatekeeperApp.swift */; };
+		79C5118D623C423C3121F953 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */; };
+		9D58AD98180B3AB15ADFC561 /* Judge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F487EA6D2EBA1AD711C3E5 /* Judge.swift */; };
+		A66C8C86CDBD4443636A6302 /* GatekeeperShieldAction.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 317ED991B8F3511498E8B640 /* GatekeeperShieldAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A6CCB5E0C017B734CA9C1FDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1EB5E9079F92D757277F3E04 /* Assets.xcassets */; };
+		C209F4BA80FB52626F354209 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */; };
+		D258DF73D91C1F8F7C627B0C /* GatekeeperMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EC0A3EE691E6855FE8C2C75F /* GatekeeperMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D3364DFB1EA217BF1138B9B8 /* ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 318B336B0E5B77271980F13C /* ShieldConfigurationExtension.swift */; };
+		E04777854B02F434ED5F4DD8 /* GatekeeperShieldConfig.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6597EB6C3A3D16E1E3C702D6 /* GatekeeperShieldConfig.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EC32B08BAADE8567B058117F /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */; };
+		F3D6C225B6FFADD424C2833F /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */; };
+		F55B7DC19FC2D63FFC2AFE52 /* VoiceRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5250F6E2BE5F61A059A723D /* VoiceRecorder.swift */; };
+		FAABCFC75DA7D7C92504B44E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ED34330A874337EDC2219DC /* ContentView.swift */; };
+		FC59C52DDC725D24DEA54DCF /* ActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 107DC4B8113938FD28C8642E /* ActivityMonitorExtension.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1C01746542676E2264E92642 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4F1D68DB03C65567D9FFB330 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FBC213DC2DD2234D7C1BFC36;
+			remoteInfo = GatekeeperShieldConfig;
+		};
+		68E8372AE5F6EF2F3B8D973E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4F1D68DB03C65567D9FFB330 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 838662331C8939068ABEE25C;
+			remoteInfo = GatekeeperShieldAction;
+		};
+		79941086753228A94FB27771 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4F1D68DB03C65567D9FFB330 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 27FCF03290A9BF498899AC70;
+			remoteInfo = GatekeeperMonitor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A08FEF108623363DD85589D3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E04777854B02F434ED5F4DD8 /* GatekeeperShieldConfig.appex in Embed Foundation Extensions */,
+				A66C8C86CDBD4443636A6302 /* GatekeeperShieldAction.appex in Embed Foundation Extensions */,
+				D258DF73D91C1F8F7C627B0C /* GatekeeperMonitor.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0ED34330A874337EDC2219DC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0F295A41F5F4CD2F27801D66 /* PleadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PleadView.swift; sourceTree = "<group>"; };
+		107DC4B8113938FD28C8642E /* ActivityMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityMonitorExtension.swift; sourceTree = "<group>"; };
+		1EB5E9079F92D757277F3E04 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		289EBE9EC6E56B7A14525B8E /* Gatekeeper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Gatekeeper.entitlements; sourceTree = "<group>"; };
+		317ED991B8F3511498E8B640 /* GatekeeperShieldAction.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = GatekeeperShieldAction.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		318B336B0E5B77271980F13C /* ShieldConfigurationExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldConfigurationExtension.swift; sourceTree = "<group>"; };
+		482DFE63F2118C3DFC3350A1 /* ShieldActionExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldActionExtension.swift; sourceTree = "<group>"; };
+		51D520E529737EA7705B3736 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		6597EB6C3A3D16E1E3C702D6 /* GatekeeperShieldConfig.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = GatekeeperShieldConfig.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		668F1E95899BFB9FE2BB5ADB /* GatekeeperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GatekeeperApp.swift; sourceTree = "<group>"; };
+		704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedState.swift; sourceTree = "<group>"; };
+		77F487EA6D2EBA1AD711C3E5 /* Judge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Judge.swift; sourceTree = "<group>"; };
+		948D084B1174A65BF31FAA5D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9DED1A8E281275E25A7CF7F9 /* ActivityMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ActivityMonitor.entitlements; sourceTree = "<group>"; };
+		C295A1E91792B1530B69CEE9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E1062D05F4706D1337E1F4BE /* ShieldConfig.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShieldConfig.entitlements; sourceTree = "<group>"; };
+		E5250F6E2BE5F61A059A723D /* VoiceRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceRecorder.swift; sourceTree = "<group>"; };
+		EA4EA1F76C073B0560445711 /* ShieldAction.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShieldAction.entitlements; sourceTree = "<group>"; };
+		EA7D64C277B941713DE830EF /* Gatekeeper.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Gatekeeper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC0A3EE691E6855FE8C2C75F /* GatekeeperMonitor.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = GatekeeperMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC38AC8C77A78541A492A409 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		20C85F5DE9127E26216B414F /* ShieldConfig */ = {
+			isa = PBXGroup;
+			children = (
+				C295A1E91792B1530B69CEE9 /* Info.plist */,
+				E1062D05F4706D1337E1F4BE /* ShieldConfig.entitlements */,
+				318B336B0E5B77271980F13C /* ShieldConfigurationExtension.swift */,
+			);
+			path = ShieldConfig;
+			sourceTree = "<group>";
+		};
+		2D3FB3E7F9E5FF7D5AB2EE3F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EA7D64C277B941713DE830EF /* Gatekeeper.app */,
+				EC0A3EE691E6855FE8C2C75F /* GatekeeperMonitor.appex */,
+				317ED991B8F3511498E8B640 /* GatekeeperShieldAction.appex */,
+				6597EB6C3A3D16E1E3C702D6 /* GatekeeperShieldConfig.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4BDF80D579CEEA196CC0622E /* ShieldAction */ = {
+			isa = PBXGroup;
+			children = (
+				EC38AC8C77A78541A492A409 /* Info.plist */,
+				EA4EA1F76C073B0560445711 /* ShieldAction.entitlements */,
+				482DFE63F2118C3DFC3350A1 /* ShieldActionExtension.swift */,
+			);
+			path = ShieldAction;
+			sourceTree = "<group>";
+		};
+		63E93874DDF1AFE001DB2501 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				704A0CE92A4FC01DEA81E9E3 /* SharedState.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		752E09BDDCF13597A07256F4 = {
+			isa = PBXGroup;
+			children = (
+				DDD6EDB7076819BE99C4AB69 /* ActivityMonitor */,
+				D3D9FD17238332CB706834F1 /* Gatekeeper */,
+				63E93874DDF1AFE001DB2501 /* Shared */,
+				4BDF80D579CEEA196CC0622E /* ShieldAction */,
+				20C85F5DE9127E26216B414F /* ShieldConfig */,
+				2D3FB3E7F9E5FF7D5AB2EE3F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D3D9FD17238332CB706834F1 /* Gatekeeper */ = {
+			isa = PBXGroup;
+			children = (
+				51D520E529737EA7705B3736 /* AppModel.swift */,
+				1EB5E9079F92D757277F3E04 /* Assets.xcassets */,
+				0ED34330A874337EDC2219DC /* ContentView.swift */,
+				289EBE9EC6E56B7A14525B8E /* Gatekeeper.entitlements */,
+				668F1E95899BFB9FE2BB5ADB /* GatekeeperApp.swift */,
+				77F487EA6D2EBA1AD711C3E5 /* Judge.swift */,
+				0F295A41F5F4CD2F27801D66 /* PleadView.swift */,
+				E5250F6E2BE5F61A059A723D /* VoiceRecorder.swift */,
+			);
+			path = Gatekeeper;
+			sourceTree = "<group>";
+		};
+		DDD6EDB7076819BE99C4AB69 /* ActivityMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				9DED1A8E281275E25A7CF7F9 /* ActivityMonitor.entitlements */,
+				107DC4B8113938FD28C8642E /* ActivityMonitorExtension.swift */,
+				948D084B1174A65BF31FAA5D /* Info.plist */,
+			);
+			path = ActivityMonitor;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		27FCF03290A9BF498899AC70 /* GatekeeperMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9A86FC6FE0F0AEE9F863D0D /* Build configuration list for PBXNativeTarget "GatekeeperMonitor" */;
+			buildPhases = (
+				5594499FE65E818B97A8C91C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GatekeeperMonitor;
+			packageProductDependencies = (
+			);
+			productName = GatekeeperMonitor;
+			productReference = EC0A3EE691E6855FE8C2C75F /* GatekeeperMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		56A6F2DA85AEEB2AC969FB8B /* Gatekeeper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DA00E46960DEDD88B0B2AF3 /* Build configuration list for PBXNativeTarget "Gatekeeper" */;
+			buildPhases = (
+				14A653339FD8DF9F66E6C6E7 /* Sources */,
+				15EC51C319C0BDD91B501FB8 /* Resources */,
+				A08FEF108623363DD85589D3 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2ED3170332B2B9F731AF624C /* PBXTargetDependency */,
+				9FE04F46C69B07FABD63D5F7 /* PBXTargetDependency */,
+				A1E320A9F93DE40EDE40F853 /* PBXTargetDependency */,
+			);
+			name = Gatekeeper;
+			packageProductDependencies = (
+			);
+			productName = Gatekeeper;
+			productReference = EA7D64C277B941713DE830EF /* Gatekeeper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		838662331C8939068ABEE25C /* GatekeeperShieldAction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 991B42B9624D40F5F85DD7A5 /* Build configuration list for PBXNativeTarget "GatekeeperShieldAction" */;
+			buildPhases = (
+				6629DD47DEF304FAD9CD46BD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GatekeeperShieldAction;
+			packageProductDependencies = (
+			);
+			productName = GatekeeperShieldAction;
+			productReference = 317ED991B8F3511498E8B640 /* GatekeeperShieldAction.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FBC213DC2DD2234D7C1BFC36 /* GatekeeperShieldConfig */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5026178F70ECCE4D6FEDBDB6 /* Build configuration list for PBXNativeTarget "GatekeeperShieldConfig" */;
+			buildPhases = (
+				57D7DA913419BF8965DAB8CB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GatekeeperShieldConfig;
+			packageProductDependencies = (
+			);
+			productName = GatekeeperShieldConfig;
+			productReference = 6597EB6C3A3D16E1E3C702D6 /* GatekeeperShieldConfig.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4F1D68DB03C65567D9FFB330 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					27FCF03290A9BF498899AC70 = {
+						DevelopmentTeam = LGQ7A69GG9;
+						ProvisioningStyle = Automatic;
+					};
+					56A6F2DA85AEEB2AC969FB8B = {
+						DevelopmentTeam = LGQ7A69GG9;
+						ProvisioningStyle = Automatic;
+					};
+					838662331C8939068ABEE25C = {
+						DevelopmentTeam = LGQ7A69GG9;
+						ProvisioningStyle = Automatic;
+					};
+					FBC213DC2DD2234D7C1BFC36 = {
+						DevelopmentTeam = LGQ7A69GG9;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 134073A7C8C9202319B0F96B /* Build configuration list for PBXProject "Gatekeeper" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 752E09BDDCF13597A07256F4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2D3FB3E7F9E5FF7D5AB2EE3F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				56A6F2DA85AEEB2AC969FB8B /* Gatekeeper */,
+				FBC213DC2DD2234D7C1BFC36 /* GatekeeperShieldConfig */,
+				838662331C8939068ABEE25C /* GatekeeperShieldAction */,
+				27FCF03290A9BF498899AC70 /* GatekeeperMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		15EC51C319C0BDD91B501FB8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6CCB5E0C017B734CA9C1FDE /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		14A653339FD8DF9F66E6C6E7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A22DD58602C5F5878B8F174 /* AppModel.swift in Sources */,
+				FAABCFC75DA7D7C92504B44E /* ContentView.swift in Sources */,
+				677C0BE3B16F8C0331F17556 /* GatekeeperApp.swift in Sources */,
+				9D58AD98180B3AB15ADFC561 /* Judge.swift in Sources */,
+				127F53E22B77E4BB381BDEC1 /* PleadView.swift in Sources */,
+				C209F4BA80FB52626F354209 /* SharedState.swift in Sources */,
+				F55B7DC19FC2D63FFC2AFE52 /* VoiceRecorder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5594499FE65E818B97A8C91C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC59C52DDC725D24DEA54DCF /* ActivityMonitorExtension.swift in Sources */,
+				79C5118D623C423C3121F953 /* SharedState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57D7DA913419BF8965DAB8CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC32B08BAADE8567B058117F /* SharedState.swift in Sources */,
+				D3364DFB1EA217BF1138B9B8 /* ShieldConfigurationExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6629DD47DEF304FAD9CD46BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3D6C225B6FFADD424C2833F /* SharedState.swift in Sources */,
+				51383A262627BEB920CFACB2 /* ShieldActionExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2ED3170332B2B9F731AF624C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FBC213DC2DD2234D7C1BFC36 /* GatekeeperShieldConfig */;
+			targetProxy = 1C01746542676E2264E92642 /* PBXContainerItemProxy */;
+		};
+		9FE04F46C69B07FABD63D5F7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 838662331C8939068ABEE25C /* GatekeeperShieldAction */;
+			targetProxy = 68E8372AE5F6EF2F3B8D973E /* PBXContainerItemProxy */;
+		};
+		A1E320A9F93DE40EDE40F853 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 27FCF03290A9BF498899AC70 /* GatekeeperMonitor */;
+			targetProxy = 79941086753228A94FB27771 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		18D0137CE1C8FC9F924944A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShieldAction/ShieldAction.entitlements;
+				INFOPLIST_FILE = ShieldAction/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.gatekeeper.shieldaction;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		32349141ADD5AA8AAF99232B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShieldConfig/ShieldConfig.entitlements;
+				INFOPLIST_FILE = ShieldConfig/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.gatekeeper.shieldconfig;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		34F38CD3EED945E31FF32716 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShieldAction/ShieldAction.entitlements;
+				INFOPLIST_FILE = ShieldAction/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.gatekeeper.shieldaction;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3F87ED9A7E9B3C984C5AAB2D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Gatekeeper/Gatekeeper.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Gatekeeper;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Gatekeeper listens while you explain why you need a blocked app.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Gatekeeper transcribes your reason on this iPhone. Audio never leaves the device.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.gatekeeper;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5CB13D2168764DE331FF9C24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = LGQ7A69GG9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		62CD6B4B6596BCB10AB1A2A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShieldConfig/ShieldConfig.entitlements;
+				INFOPLIST_FILE = ShieldConfig/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.gatekeeper.shieldconfig;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		95736E62C83A8B63ACE890F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Gatekeeper/Gatekeeper.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Gatekeeper;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Gatekeeper listens while you explain why you need a blocked app.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Gatekeeper transcribes your reason on this iPhone. Audio never leaves the device.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.gatekeeper;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B9FCD8FBA7239A48EA497D8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ActivityMonitor/ActivityMonitor.entitlements;
+				INFOPLIST_FILE = ActivityMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.gatekeeper.monitor;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E795C89E98F759F31EE89F3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ActivityMonitor/ActivityMonitor.entitlements;
+				INFOPLIST_FILE = ActivityMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.gatekeeper.monitor;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F2C27435CC095F5C42CBA80A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = LGQ7A69GG9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		134073A7C8C9202319B0F96B /* Build configuration list for PBXProject "Gatekeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5CB13D2168764DE331FF9C24 /* Debug */,
+				F2C27435CC095F5C42CBA80A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5026178F70ECCE4D6FEDBDB6 /* Build configuration list for PBXNativeTarget "GatekeeperShieldConfig" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62CD6B4B6596BCB10AB1A2A3 /* Debug */,
+				32349141ADD5AA8AAF99232B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8DA00E46960DEDD88B0B2AF3 /* Build configuration list for PBXNativeTarget "Gatekeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F87ED9A7E9B3C984C5AAB2D /* Debug */,
+				95736E62C83A8B63ACE890F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		991B42B9624D40F5F85DD7A5 /* Build configuration list for PBXNativeTarget "GatekeeperShieldAction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34F38CD3EED945E31FF32716 /* Debug */,
+				18D0137CE1C8FC9F924944A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A9A86FC6FE0F0AEE9F863D0D /* Build configuration list for PBXNativeTarget "GatekeeperMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9FCD8FBA7239A48EA497D8A /* Debug */,
+				E795C89E98F759F31EE89F3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4F1D68DB03C65567D9FFB330 /* Project object */;
+}
