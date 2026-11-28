@@ -50,7 +50,7 @@ All share `Shared/SharedState.swift` and the App Group `group.com.spencerjanis.p
 ```bash
 brew install xcodegen   # once
 xcodegen generate
-xcodebuild -scheme Gatekeeper -destination 'id=<xcodebuild-device-id>' -allowProvisioningUpdates -derivedDataPath build build
+xcodebuild -project Gatekeeper.xcodeproj -scheme Gatekeeper -destination 'id=<xcodebuild-device-id>' -allowProvisioningUpdates -derivedDataPath build build
 xcrun devicectl device install app --device <devicectl-udid> build/Build/Products/Debug-iphoneos/Gatekeeper.app
 xcrun devicectl device process launch --device <devicectl-udid> com.spencerjanis.poc.gatekeeper
 ```
