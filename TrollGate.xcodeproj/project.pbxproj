@@ -10,6 +10,7 @@
 		0068D1F0661DA15765B52163 /* TrollVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24DF7B60FBE275B34774D642 /* TrollVoice.swift */; };
 		287768D19A98702F5C9A2E69 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FDD5A13ADC40CC948FBCC4A /* ContentView.swift */; };
 		2913DD02CE5469DA29750070 /* CaveShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 63CDD4FD44FAEB2AAF85FFAB /* CaveShaders.metal */; };
+		35956C193C4D0415BE79233E /* ForgeScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BA596A4C153B7BDFF828091 /* ForgeScene.swift */; };
 		6A1CBC82B9298748D63A2769 /* BridgeScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 712F368D79E5CD60583DF979 /* BridgeScene.swift */; };
 		770A131D887A0E0F042E53D4 /* PeakScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0D63BA0345560410B82CE6 /* PeakScene.swift */; };
 		84E07CB125A3C65BA46B8922 /* TrollArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5444D8F136D3E2E4ACE7C5E /* TrollArt.swift */; };
@@ -19,15 +20,14 @@
 		958375AF67CF8B54880DAA6D /* Replies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2561FD982B13C838EBB34157 /* Replies.swift */; };
 		D3812D86528B99E47866086A /* CaveScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A0D18A451A17573ECBF9F5 /* CaveScene.swift */; };
 		E5433D100B0EDC382B0BF2A5 /* TrollBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB94CC53B1C982502B8BC947 /* TrollBrain.swift */; };
-		EF3712FD7A57D8FC30B7A205 /* Stubs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1403A1DE8613FC811C117A /* Stubs.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		1FDD5A13ADC40CC948FBCC4A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		24DF7B60FBE275B34774D642 /* TrollVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrollVoice.swift; sourceTree = "<group>"; };
 		2561FD982B13C838EBB34157 /* Replies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Replies.swift; sourceTree = "<group>"; };
+		2BA596A4C153B7BDFF828091 /* ForgeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgeScene.swift; sourceTree = "<group>"; };
 		3C86659780EAD3DB42E5D011 /* SwampScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwampScene.swift; sourceTree = "<group>"; };
-		5B1403A1DE8613FC811C117A /* Stubs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stubs.swift; sourceTree = "<group>"; };
 		63CDD4FD44FAEB2AAF85FFAB /* CaveShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = CaveShaders.metal; sourceTree = "<group>"; };
 		712F368D79E5CD60583DF979 /* BridgeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeScene.swift; sourceTree = "<group>"; };
 		7AEB71A0DA782E880DB4407A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -86,8 +86,8 @@
 			children = (
 				712F368D79E5CD60583DF979 /* BridgeScene.swift */,
 				A7A0D18A451A17573ECBF9F5 /* CaveScene.swift */,
+				2BA596A4C153B7BDFF828091 /* ForgeScene.swift */,
 				DD0D63BA0345560410B82CE6 /* PeakScene.swift */,
-				5B1403A1DE8613FC811C117A /* Stubs.swift */,
 				3C86659780EAD3DB42E5D011 /* SwampScene.swift */,
 				C5444D8F136D3E2E4ACE7C5E /* TrollArt.swift */,
 			);
@@ -165,11 +165,11 @@
 				D3812D86528B99E47866086A /* CaveScene.swift in Sources */,
 				2913DD02CE5469DA29750070 /* CaveShaders.metal in Sources */,
 				287768D19A98702F5C9A2E69 /* ContentView.swift in Sources */,
+				35956C193C4D0415BE79233E /* ForgeScene.swift in Sources */,
 				86AAA50D9626EC586A69FA27 /* Listener.swift in Sources */,
 				8EDF67D7E414088432971D1C /* Noise.swift in Sources */,
 				770A131D887A0E0F042E53D4 /* PeakScene.swift in Sources */,
 				958375AF67CF8B54880DAA6D /* Replies.swift in Sources */,
-				EF3712FD7A57D8FC30B7A205 /* Stubs.swift in Sources */,
 				8F891888611E6C9CCF6AA193 /* SwampScene.swift in Sources */,
 				84E07CB125A3C65BA46B8922 /* TrollArt.swift in Sources */,
 				E5433D100B0EDC382B0BF2A5 /* TrollBrain.swift in Sources */,

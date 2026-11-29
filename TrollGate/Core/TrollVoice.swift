@@ -27,6 +27,7 @@ final class TrollVoice: NSObject, AVSpeechSynthesizerDelegate {
     private var synthDone = false
     private var converter: AVAudioConverter?
     private var gotAudio = false
+    private var playStart: CFTimeInterval?
 
     // Fallback when the synthesizer can't render to buffers (e.g. some simulators):
     // speak directly and animate from a fake syllable envelope.
@@ -76,6 +77,7 @@ final class TrollVoice: NSObject, AVSpeechSynthesizerDelegate {
         gotAudio = false
         converter = nil
         usingFallback = false
+        playStart = nil
         lock.unlock()
 
         synth.write(utterance) { [weak self] buffer in
@@ -113,12 +115,14 @@ final class TrollVoice: NSObject, AVSpeechSynthesizerDelegate {
             let syl = abs(sin(elapsed * 11.0)) * (0.55 + 0.45 * Noise.value(elapsed * 3))
             return syl
         }
-        guard !envelope.isEmpty,
-              let nodeTime = player.lastRenderTime,
-              let playerTime = player.playerTime(forNodeTime: nodeTime) else { return 0 }
-        // Compensate for output latency so the mouth hits the sound you hear.
-        let latency = AVAudioSession.sharedInstance().outputLatency
-        let seconds = Double(playerTime.sampleTime) / playerTime.sampleRate - latency + 0.03
+        guard !envelope.isEmpty, let playStart else { return 0 }
+        var seconds = t - playStart
+        if engine.isRunning, let nodeTime = player.lastRenderTime, nodeTime.isSampleTimeValid,
+           let playerTime = player.playerTime(forNodeTime: nodeTime) {
+            // Use the player's own clock, compensating for output latency so the mouth hits the sound you hear.
+            let latency = AVAudioSession.sharedInstance().outputLatency
+            seconds = Double(playerTime.sampleTime) / playerTime.sampleRate - latency + 0.03
+        }
         let idx = Int(seconds * 100)
         guard idx >= 0, idx < envelope.count else { return 0 }
         // Peak over a 30 ms neighborhood for a punchier, less jittery jaw.
@@ -136,8 +140,11 @@ final class TrollVoice: NSObject, AVSpeechSynthesizerDelegate {
         if pcm.frameLength == 0 {
             synthDone = true
             let finished = played == scheduled
+            // Watchdog: if the audio device never renders (no output route), still end on time.
+            let remaining = Double(envelope.count) / 100 - (CACurrentMediaTime() - (playStart ?? CACurrentMediaTime())) + 0.5
             lock.unlock()
             if finished { finish(generation: gen) }
+            DispatchQueue.main.asyncAfter(deadline: .now() + max(0.2, remaining)) { [weak self] in self?.finish(generation: gen) }
             return
         }
         gotAudio = true
@@ -164,9 +171,12 @@ final class TrollVoice: NSObject, AVSpeechSynthesizerDelegate {
             self.lock.unlock()
             if finished { self.finish(generation: gen) }
         }
+        lock.lock()
+        if playStart == nil { playStart = CACurrentMediaTime() }
+        lock.unlock()
         if !player.isPlaying {
             startEngineIfNeeded()
-            player.play()
+            if engine.isRunning { player.play() }
         }
     }
 
