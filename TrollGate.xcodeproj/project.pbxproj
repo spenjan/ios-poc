@@ -11,9 +11,11 @@
 		287768D19A98702F5C9A2E69 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FDD5A13ADC40CC948FBCC4A /* ContentView.swift */; };
 		2913DD02CE5469DA29750070 /* CaveShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 63CDD4FD44FAEB2AAF85FFAB /* CaveShaders.metal */; };
 		6A1CBC82B9298748D63A2769 /* BridgeScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 712F368D79E5CD60583DF979 /* BridgeScene.swift */; };
+		770A131D887A0E0F042E53D4 /* PeakScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0D63BA0345560410B82CE6 /* PeakScene.swift */; };
 		84E07CB125A3C65BA46B8922 /* TrollArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5444D8F136D3E2E4ACE7C5E /* TrollArt.swift */; };
 		86AAA50D9626EC586A69FA27 /* Listener.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85E4CCF93ABC7918FB96A61 /* Listener.swift */; };
 		8EDF67D7E414088432971D1C /* Noise.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE78DE9B1047E90857708943 /* Noise.swift */; };
+		8F891888611E6C9CCF6AA193 /* SwampScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C86659780EAD3DB42E5D011 /* SwampScene.swift */; };
 		958375AF67CF8B54880DAA6D /* Replies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2561FD982B13C838EBB34157 /* Replies.swift */; };
 		D3812D86528B99E47866086A /* CaveScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A0D18A451A17573ECBF9F5 /* CaveScene.swift */; };
 		E5433D100B0EDC382B0BF2A5 /* TrollBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB94CC53B1C982502B8BC947 /* TrollBrain.swift */; };
@@ -24,6 +26,7 @@
 		1FDD5A13ADC40CC948FBCC4A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		24DF7B60FBE275B34774D642 /* TrollVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrollVoice.swift; sourceTree = "<group>"; };
 		2561FD982B13C838EBB34157 /* Replies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Replies.swift; sourceTree = "<group>"; };
+		3C86659780EAD3DB42E5D011 /* SwampScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwampScene.swift; sourceTree = "<group>"; };
 		5B1403A1DE8613FC811C117A /* Stubs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stubs.swift; sourceTree = "<group>"; };
 		63CDD4FD44FAEB2AAF85FFAB /* CaveShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = CaveShaders.metal; sourceTree = "<group>"; };
 		712F368D79E5CD60583DF979 /* BridgeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeScene.swift; sourceTree = "<group>"; };
@@ -32,6 +35,7 @@
 		C5444D8F136D3E2E4ACE7C5E /* TrollArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrollArt.swift; sourceTree = "<group>"; };
 		D5B17B2A11F593052B30AE0E /* TrollGate.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TrollGate.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D85E4CCF93ABC7918FB96A61 /* Listener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Listener.swift; sourceTree = "<group>"; };
+		DD0D63BA0345560410B82CE6 /* PeakScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeakScene.swift; sourceTree = "<group>"; };
 		EB94CC53B1C982502B8BC947 /* TrollBrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrollBrain.swift; sourceTree = "<group>"; };
 		FE78DE9B1047E90857708943 /* Noise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Noise.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -82,7 +86,9 @@
 			children = (
 				712F368D79E5CD60583DF979 /* BridgeScene.swift */,
 				A7A0D18A451A17573ECBF9F5 /* CaveScene.swift */,
+				DD0D63BA0345560410B82CE6 /* PeakScene.swift */,
 				5B1403A1DE8613FC811C117A /* Stubs.swift */,
+				3C86659780EAD3DB42E5D011 /* SwampScene.swift */,
 				C5444D8F136D3E2E4ACE7C5E /* TrollArt.swift */,
 			);
 			path = Scenes;
@@ -161,8 +167,10 @@
 				287768D19A98702F5C9A2E69 /* ContentView.swift in Sources */,
 				86AAA50D9626EC586A69FA27 /* Listener.swift in Sources */,
 				8EDF67D7E414088432971D1C /* Noise.swift in Sources */,
+				770A131D887A0E0F042E53D4 /* PeakScene.swift in Sources */,
 				958375AF67CF8B54880DAA6D /* Replies.swift in Sources */,
 				EF3712FD7A57D8FC30B7A205 /* Stubs.swift in Sources */,
+				8F891888611E6C9CCF6AA193 /* SwampScene.swift in Sources */,
 				84E07CB125A3C65BA46B8922 /* TrollArt.swift in Sources */,
 				E5433D100B0EDC382B0BF2A5 /* TrollBrain.swift in Sources */,
 				0068D1F0661DA15765B52163 /* TrollVoice.swift in Sources */,
