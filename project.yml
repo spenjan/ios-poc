@@ -1,0 +1,37 @@
+name: TrollGate
+options:
+  bundleIdPrefix: com.spencerjanis.poc
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: LGQ7A69GG9
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  TrollGate:
+    type: application
+    platform: iOS
+    sources:
+      - TrollGate
+    info:
+      path: TrollGate/Info.plist
+      properties:
+        CFBundleDisplayName: Troll Gate
+        # Lets Core Animation, SpriteKit and display links run at 120 Hz on ProMotion iPhones.
+        CADisableMinimumFrameDurationOnPhone: true
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        NSMicrophoneUsageDescription: The troll listens when you speak to it.
+        NSSpeechRecognitionUsageDescription: Your words are transcribed on this iPhone so the troll knows you spoke. Audio never leaves the device.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spencerjanis.poc.trollgate
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

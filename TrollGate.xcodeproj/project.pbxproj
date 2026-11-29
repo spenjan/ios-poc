@@ -1,0 +1,360 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0068D1F0661DA15765B52163 /* TrollVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24DF7B60FBE275B34774D642 /* TrollVoice.swift */; };
+		287768D19A98702F5C9A2E69 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FDD5A13ADC40CC948FBCC4A /* ContentView.swift */; };
+		2913DD02CE5469DA29750070 /* CaveShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 63CDD4FD44FAEB2AAF85FFAB /* CaveShaders.metal */; };
+		6A1CBC82B9298748D63A2769 /* BridgeScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 712F368D79E5CD60583DF979 /* BridgeScene.swift */; };
+		84E07CB125A3C65BA46B8922 /* TrollArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5444D8F136D3E2E4ACE7C5E /* TrollArt.swift */; };
+		86AAA50D9626EC586A69FA27 /* Listener.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85E4CCF93ABC7918FB96A61 /* Listener.swift */; };
+		8EDF67D7E414088432971D1C /* Noise.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE78DE9B1047E90857708943 /* Noise.swift */; };
+		958375AF67CF8B54880DAA6D /* Replies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2561FD982B13C838EBB34157 /* Replies.swift */; };
+		D3812D86528B99E47866086A /* CaveScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A0D18A451A17573ECBF9F5 /* CaveScene.swift */; };
+		E5433D100B0EDC382B0BF2A5 /* TrollBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB94CC53B1C982502B8BC947 /* TrollBrain.swift */; };
+		EF3712FD7A57D8FC30B7A205 /* Stubs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1403A1DE8613FC811C117A /* Stubs.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1FDD5A13ADC40CC948FBCC4A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		24DF7B60FBE275B34774D642 /* TrollVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrollVoice.swift; sourceTree = "<group>"; };
+		2561FD982B13C838EBB34157 /* Replies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Replies.swift; sourceTree = "<group>"; };
+		5B1403A1DE8613FC811C117A /* Stubs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stubs.swift; sourceTree = "<group>"; };
+		63CDD4FD44FAEB2AAF85FFAB /* CaveShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = CaveShaders.metal; sourceTree = "<group>"; };
+		712F368D79E5CD60583DF979 /* BridgeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeScene.swift; sourceTree = "<group>"; };
+		7AEB71A0DA782E880DB4407A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A7A0D18A451A17573ECBF9F5 /* CaveScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaveScene.swift; sourceTree = "<group>"; };
+		C5444D8F136D3E2E4ACE7C5E /* TrollArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrollArt.swift; sourceTree = "<group>"; };
+		D5B17B2A11F593052B30AE0E /* TrollGate.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TrollGate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D85E4CCF93ABC7918FB96A61 /* Listener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Listener.swift; sourceTree = "<group>"; };
+		EB94CC53B1C982502B8BC947 /* TrollBrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrollBrain.swift; sourceTree = "<group>"; };
+		FE78DE9B1047E90857708943 /* Noise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Noise.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		378109CFA498D4AFF7241D8D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D85E4CCF93ABC7918FB96A61 /* Listener.swift */,
+				FE78DE9B1047E90857708943 /* Noise.swift */,
+				2561FD982B13C838EBB34157 /* Replies.swift */,
+				EB94CC53B1C982502B8BC947 /* TrollBrain.swift */,
+				24DF7B60FBE275B34774D642 /* TrollVoice.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		7E6C09E66D33680064321858 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				63CDD4FD44FAEB2AAF85FFAB /* CaveShaders.metal */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		AA29132435D3D8647030931C /* TrollGate */ = {
+			isa = PBXGroup;
+			children = (
+				1FDD5A13ADC40CC948FBCC4A /* ContentView.swift */,
+				7AEB71A0DA782E880DB4407A /* Info.plist */,
+				378109CFA498D4AFF7241D8D /* Core */,
+				C674B48EB68D3F0441D23C0D /* Scenes */,
+				7E6C09E66D33680064321858 /* Shaders */,
+			);
+			path = TrollGate;
+			sourceTree = "<group>";
+		};
+		BFFCE2EE2E80801947A78E79 = {
+			isa = PBXGroup;
+			children = (
+				AA29132435D3D8647030931C /* TrollGate */,
+				DF3E76EE4B8D3F0BA129FC9F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C674B48EB68D3F0441D23C0D /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				712F368D79E5CD60583DF979 /* BridgeScene.swift */,
+				A7A0D18A451A17573ECBF9F5 /* CaveScene.swift */,
+				5B1403A1DE8613FC811C117A /* Stubs.swift */,
+				C5444D8F136D3E2E4ACE7C5E /* TrollArt.swift */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		DF3E76EE4B8D3F0BA129FC9F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D5B17B2A11F593052B30AE0E /* TrollGate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B7F69755CE4738803FB4FD73 /* TrollGate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED3396D7EC992ADC2DB5ECC6 /* Build configuration list for PBXNativeTarget "TrollGate" */;
+			buildPhases = (
+				7805B4A29CD926C75CE225DD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TrollGate;
+			packageProductDependencies = (
+			);
+			productName = TrollGate;
+			productReference = D5B17B2A11F593052B30AE0E /* TrollGate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7C83F483D9D9F76DB33366EE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B7F69755CE4738803FB4FD73 = {
+						DevelopmentTeam = LGQ7A69GG9;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 549A383EDF10044FBEEA077D /* Build configuration list for PBXProject "TrollGate" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BFFCE2EE2E80801947A78E79;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DF3E76EE4B8D3F0BA129FC9F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B7F69755CE4738803FB4FD73 /* TrollGate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7805B4A29CD926C75CE225DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A1CBC82B9298748D63A2769 /* BridgeScene.swift in Sources */,
+				D3812D86528B99E47866086A /* CaveScene.swift in Sources */,
+				2913DD02CE5469DA29750070 /* CaveShaders.metal in Sources */,
+				287768D19A98702F5C9A2E69 /* ContentView.swift in Sources */,
+				86AAA50D9626EC586A69FA27 /* Listener.swift in Sources */,
+				8EDF67D7E414088432971D1C /* Noise.swift in Sources */,
+				958375AF67CF8B54880DAA6D /* Replies.swift in Sources */,
+				EF3712FD7A57D8FC30B7A205 /* Stubs.swift in Sources */,
+				84E07CB125A3C65BA46B8922 /* TrollArt.swift in Sources */,
+				E5433D100B0EDC382B0BF2A5 /* TrollBrain.swift in Sources */,
+				0068D1F0661DA15765B52163 /* TrollVoice.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A4308CFC07B6D446018B745 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = LGQ7A69GG9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2BE725ECA369F06EE40A345F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = LGQ7A69GG9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		43C4C63A48491EAEDBEBC6FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TrollGate/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.trollgate;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FDC0406CD293BA416167E79C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TrollGate/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.spencerjanis.poc.trollgate;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		549A383EDF10044FBEEA077D /* Build configuration list for PBXProject "TrollGate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BE725ECA369F06EE40A345F /* Debug */,
+				1A4308CFC07B6D446018B745 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ED3396D7EC992ADC2DB5ECC6 /* Build configuration list for PBXNativeTarget "TrollGate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FDC0406CD293BA416167E79C /* Debug */,
+				43C4C63A48491EAEDBEBC6FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7C83F483D9D9F76DB33366EE /* Project object */;
+}
